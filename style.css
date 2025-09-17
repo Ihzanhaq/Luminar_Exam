@@ -1,0 +1,39 @@
+body{
+    background-image: url('https://images.pexels.com/photos/303383/pexels-photo-303383.jpeg');
+    background-size: cover;
+}
+
+
+
+.nav-custom{
+    margin-left: 30px;
+}
+
+.hero h1{
+    font-weight: 700;
+    font-size: 4rem;
+    text-align: center;
+}
+
+.line{
+    width: 100px;
+    border-radius: 10px;
+    background-color: red;
+    height: 10px;
+}
+
+.hero{
+    gap:30px
+}
+
+.hero p{
+    text-align: center;
+    font-size: 20px;
+}
+
+.hero button{
+    border-radius: 20px;
+    padding: 10px 30px;
+    font-weight: 500;
+    font-size: 15px;
+}
